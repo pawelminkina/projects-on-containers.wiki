@@ -6,7 +6,7 @@ You'll find here some information about this project, if you are interested.
 
 Information about setting up development environment, and some application problems
 
-- Starting with Visual studio with requirements link 
+- [Starting with Visual Studio 2022 on Windows](https://github.com/pavixonpl/projects-on-containers/wiki/Running-with-Visual-Studio-on-Windows)
 - Frequent erros page link
 
 ## Explore
