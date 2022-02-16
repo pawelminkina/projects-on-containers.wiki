@@ -13,6 +13,6 @@ Information about setting up development environment, and some application probl
 
 Information and details to help you getting to know Project on containers from these points of view
 
-- Architecture link
-- Application UI link
-- Code link
+- [Architecture](https://github.com/pavixonpl/projects-on-containers/wiki/Architecture)
+- [Application](https://github.com/pavixonpl/projects-on-containers/wiki/Explore-the-application)
+- [Code](https://github.com/pavixonpl/projects-on-containers/wiki/Explore-the-code)
