@@ -130,4 +130,5 @@ Response should be 204, we can see in GET Issue that new status has been applied
 
 ![getisssue](https://user-images.githubusercontent.com/56199357/154285581-7a7d9426-1e19-49be-ac83-00b65e72080b.png)
 
-## If you want to create UI feel free to contact me if you have some problems via LinkedIn
+## NOTES
+If you want to create UI feel free to contact me if you have some problems via LinkedIn
