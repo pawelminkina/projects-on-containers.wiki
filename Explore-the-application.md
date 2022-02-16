@@ -8,7 +8,7 @@ There you will find informations how to navigate with swagger, to see all applic
 
 First let's open browser with **incognitio window**.
 
-**Note:** There is a problem that swagger can't logut from Identity Server, if you have any ideas, how it can be fixed, feel free to create PR, or just contact me personally on LinkedIn.
+**Note:** There is a problem that swagger can't logut from Identity Server, if you have any ideas, how it can be fixed, feel free to create PR, or just contact me personally on LinkedIn. More about current problem you will find there: [Frequent Erros](https://github.com/pavixonpl/projects-on-containers/wiki/Frequent-Errors)
 
 Enter address **"host.docker.internal:15015"** and select **Authorize**
 
