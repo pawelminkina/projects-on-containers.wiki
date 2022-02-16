@@ -101,7 +101,33 @@ After executing this methods you can see in GET status flow response, that new c
 ![newconnections](https://user-images.githubusercontent.com/56199357/154250873-3bd418fa-130d-46fa-8d2c-bec2d98beb4f.png)
 
 ### Creating Issue
+Issue can be created using **/Issues POST metod** with provided name, group of issues id, and text content for issue
+
+![creating issue](https://user-images.githubusercontent.com/56199357/154283012-f07b7ea0-44c5-41c5-90d6-4b4bffa286ff.png)
+
+![createissue response](https://user-images.githubusercontent.com/56199357/154283146-0f1ddb5f-347e-4480-93c4-555e2136ae5c.png)
+
+Now we can see that issue in method **GET Issues/{id}** where id is taken from create issue response
+
+![getissue](https://user-images.githubusercontent.com/56199357/154283931-769ff356-57ca-44b2-b31f-7adeda89a52a.png)
 
 ### Changing Issues Text Content
 
+In order to change issues text content we have to use **PUT metod ​/Issues​/{id}​/textContent**, we have to provide new text content in body
+
+![textcontenissue](https://user-images.githubusercontent.com/56199357/154284198-a84a053b-3871-4b5f-ba3e-6d7e4fd44a60.png)
+
+Result should be 204, we can see in GET Issue that new content has been applied
+
+![newtextcontentget](https://user-images.githubusercontent.com/56199357/154284845-40241ba2-9690-47a0-8266-35b2542f3d45.png)
+
 ### Changing Issues Status
+We can alaso change status in flow from "To Do" to created by us "Review". In order to do that we need to use PUT method **Issues​/{id}​/changestatus**, and provide there id of issue and id of new status in flow id, that mean id of review status, we can find it in details of GET status flow.
+
+![change stattus](https://user-images.githubusercontent.com/56199357/154285430-79caf3ff-7189-44d3-a74d-4c630b2d97e2.png)
+
+Response should be 204, we can see in GET Issue that new status has been applied
+
+![getisssue](https://user-images.githubusercontent.com/56199357/154285581-7a7d9426-1e19-49be-ac83-00b65e72080b.png)
+
+## If you want to create UI feel free to contact me if you have some problems via LinkedIn
