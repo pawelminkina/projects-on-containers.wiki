@@ -4,7 +4,7 @@ You'll find here some information about this project, if you are interested.
 
 ## Getting started
 
-Information about setting up development environment
+Information about setting up development environment, and some application problems
 
 - Starting with Visual studio with requirements link 
 - Frequent erros page link
